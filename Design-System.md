@@ -6,7 +6,7 @@
 
 Primary: #34343c
 
-Colors palette:
+Colors scheme:
 * #ede5d0
 * #e24338
 * #34343c
